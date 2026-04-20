@@ -4,12 +4,12 @@ Nessa atividade, vamos dar os primeiros passos com JavaScript, praticando com a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
+- Nome: Luiz Felipe Pereira Guimarães
+- Matricula: 925588
 
 ## Print do console do navegador
 
-<<  COLOQUE A IMAGEM AQUI >>
+![ImagemConsoleJs](public/imgs/PrintConsoleJs.png)
 
 
 
